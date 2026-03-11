@@ -1,6 +1,6 @@
 variable "instance_type" {
     description = "This is for the instance type"
-    default = "t3.micro"
+    default = "t3.small"
   
 }
 
