@@ -39,6 +39,6 @@ resource "aws_instance" "web" {
   instance_type = var.instance_type
 
   tags = {
-    Name = "demo-instance"
+    Name = "dms-instance"
   }
 }
